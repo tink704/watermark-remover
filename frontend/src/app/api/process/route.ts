@@ -81,7 +81,7 @@ export async function POST(req: NextRequest) {
       .png()
       .toBuffer();
 
-    return new NextResponse(finalBuffer, {
+    return new NextResponse(new Uint8Array(finalBuffer), {
       headers: { "Content-Type": "image/png" },
     });
   } catch (error) {
