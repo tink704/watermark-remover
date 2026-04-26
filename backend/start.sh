@@ -14,7 +14,10 @@ fi
 echo "[INFO] Activating virtual environment..."
 source .venv/bin/activate
 
-echo "[INFO] Installing dependencies..."
+echo "[INFO] Installing PyTorch (CPU version)..."
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+echo "[INFO] Installing remaining dependencies..."
 pip install -r requirements.txt
 
 echo ""
